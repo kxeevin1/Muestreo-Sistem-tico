@@ -1,3 +1,3 @@
-# Muestreo-Sistem-tico
+# Muestreo-Sistematico
 KEVIN CARREÑO 20242020308
 ANDRES TOVAR 20232020024
